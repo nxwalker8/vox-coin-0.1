@@ -1,0 +1,14 @@
+{
+  "name": "vox-coin-mev",
+  "version": "2.0.0",
+  "description": "Production grade Flashbots bundle MEV engine.",
+  "main": "scripts/bot.js",
+  "dependencies": {
+    "@flashbots/ethers-provider-bundle": "^1.0.0",
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@openzeppelin/contracts": "^5.0.2",
+    "dotenv": "^16.4.5",
+    "ethers": "^6.11.1",
+    "hardhat": "^2.22.2"
+  }
+}
